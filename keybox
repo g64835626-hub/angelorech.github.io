@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>KeyBox Console</title>
+</head>
+
+<body style="background:black; color:white; text-align:center; font-family:Arial;">
+
+  <h1>🎮 KeyBox Console</h1>
+  <h2>Escolha um jogo</h2>
+
+  <button onclick="abrirJogo()">🛹 Skate Simulator</button>
+
+  <div id="jogo" style="margin-top:20px;"></div>
+
+  <script>
+    function abrirJogo() {
+      document.getElementById("jogo").innerHTML = `
+        <iframe src="https://scratch.mit.edu/projects/1294681112/embed"
+        width="800" height="600"></iframe>
+      `;
+    }
+  </script>
+
+</body>
+</html>
